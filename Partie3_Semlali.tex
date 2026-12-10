@@ -1,0 +1,164 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+
+\usetheme{Madrid}
+
+
+\newcommand{\photo}[3]{
+	\IfFileExists{PHOTO-#1-SEMLALI.jpeg}{\includegraphics[width=#2,height=#3,keepaspectratio]{PHOTO-#1-SEMLALI.jpeg}}{
+		\IfFileExists{PHOTO_#1_SEMLALI.jpeg}{\includegraphics[width=#2,height=#3,keepaspectratio]{PHOTO_#1_SEMLALI.jpeg}}{
+			\IfFileExists{PHOTO #1 SEMLALI.jpeg}{\includegraphics[width=#2,height=#3,keepaspectratio]{"PHOTO #1 SEMLALI.jpeg"}}{
+				\fbox{\footnotesize Image PHOTO-#1-SEMLALI.jpeg introuvable}}}}}
+
+\title[Les réseaux sociaux professionnels et l'employabilité]{Les réseaux sociaux professionnels et l'employabilité}
+\subtitle{Exposé de groupe}
+\author[Groupe APCI]{Abdelhadi Nait Tahar \and Mohamed Amine Ennaceri \\ \and Es-Samlali Mohammed \and Montassir Elmansour}
+\institute[ENTA-D]{\footnotesize ENTA-D \quad Filière : APCI\\Module : outils numériques, programmation collaborative et culture digitale (115)\\\normalsize Encadré par : Pr. Ayoub Jibouni}
+\date{}
+
+\begin{document}
+
+	\section{Partie 3 : Application pratique (cas LinkedIn)}
+	\begin{frame}[plain]
+		\centering
+		\vfill
+		{\usebeamerfont{title}\usebeamercolor[fg]{structure}\LARGE\bfseries Partie 3\par}
+		\vspace{0.5cm}
+		{\Large Application pratique\par}
+		\vspace{0.3cm}
+		{\normalsize Cas LinkedIn : profil étudiant, reformulation, prise de contact et autoévaluation\par}
+		\vspace{0.6cm}
+		{\small\itshape Présentée par Es-Samlali Mohammed\par}
+		\vfill
+	\end{frame}
+	
+	\begin{frame}{1. Le profil LinkedIn : point de départ}
+		\begin{columns}[T]
+			\column{0.54\textwidth}
+				\footnotesize
+				\begin{itemize}
+					\item \textbf{Objectif} : passer de la théorie à la pratique en analysant un profil réel et en mesurant son effet sur l'employabilité.
+					\item \textbf{Pourquoi LinkedIn ?} C'est le réseau professionnel le plus utilisé par les recruteurs pour chercher et vérifier des candidats.
+					\item \textbf{Constat de départ} : un profil presque vide donne une première impression faible, et les recruteurs passent très vite au profil suivant.
+					\item \textbf{Ce que le recruteur voit d'abord} : la photo, le titre, le résumé, puis les expériences et les compétences.
+					\item \textbf{Démarche} : analyser, reformuler, entrer en contact, puis évaluer le résultat.
+				\end{itemize}
+						\column{0.42\textwidth}
+				\centering
+				\photo{1}{\linewidth}{0.62\textheight}\\[2pt]
+				{\scriptsize Profil avant modification}
+					\end{columns}
+	\end{frame}
+	
+	\begin{frame}{Analyse du profil : ce qui manque et pourquoi}
+		\footnotesize
+		\begin{tabular}{|p{2.4cm}|p{4.2cm}|p{5.4cm}|}
+			\hline
+			\textbf{Élément} & \textbf{Constat} & \textbf{Amélioration et raison}\\
+			\hline
+			Photo & Peu professionnelle ou absente & Photo nette, fond neutre, visage visible : elle inspire confiance\\ \hline
+			Titre & Trop général (« Étudiant ») & Préciser le domaine et les compétences : il apparaît dans les recherches\\ \hline
+			Résumé (« À propos ») & Court ou absent & 3 à 5 phrases : profil, atouts, objectif professionnel\\ \hline
+			Expériences & Descriptions vagues & Missions concrètes et résultats obtenus, pour prouver les compétences\\ \hline
+			Compétences & Peu nombreuses & Compétences ciblées sur le poste visé, avec mots-clés du secteur\\
+			\hline
+		\end{tabular}
+		\vspace{6pt}
+		
+		\small
+		\textbf{À retenir :} chaque rubrique répond à une question du recruteur : \emph{qui est-il ? que sait-il faire ? que cherche-t-il ?}
+	\end{frame}
+	
+	\begin{frame}{2. Reformulation : rendre le profil clair et convaincant}
+		\begin{columns}[T]
+			\column{0.60\textwidth}
+				\footnotesize
+				\begin{tabular}{|p{1.4cm}|p{2.6cm}|p{4cm}|}
+					\hline
+					& \textbf{Avant} & \textbf{Après}\\
+					\hline
+					Titre & Étudiant & Étudiant en ingénierie, rigoureux, à la recherche d'un stage\\ \hline
+					Résumé & Aucun & Parcours, compétences et projet professionnel en quelques lignes\\ \hline
+					Mission & Projet de groupe & Projet de groupe : rôle précis et résultat obtenu\\
+					\hline
+				\end{tabular}
+				\vspace{5pt}
+				
+				\footnotesize
+				\textbf{Trois règles de reformulation :}
+				\begin{itemize}
+					\item \textbf{Clarté} : phrases courtes, sans jargon inutile.
+					\item \textbf{Précision} : faits et résultats plutôt que généralités.
+					\item \textbf{Mots-clés} : ceux du secteur visé, pour être trouvé.
+				\end{itemize}
+						\column{0.36\textwidth}
+				\centering
+				\photo{2}{\linewidth}{0.6\textheight}\\[2pt]
+				{\scriptsize Profil après reformulation}
+					\end{columns}
+	\end{frame}
+	
+	\begin{frame}{3. La prise de contact : un message court et personnalisé}
+		\begin{columns}[T]
+			\column{0.56\textwidth}
+				\footnotesize
+				\textbf{Structure d'un bon message :}
+				\begin{enumerate}
+					\item \textbf{Salutation et présentation} : qui je suis, en une phrase.
+					\item \textbf{Raison du contact} : stage, conseil ou échange sur le métier.
+					\item \textbf{Point commun} : formation, secteur ou groupe, pour créer le lien.
+					\item \textbf{Demande claire} : un court échange, puis un remerciement.
+				\end{enumerate}
+				\vspace{3pt}
+				\textbf{Pourquoi c'est efficace ?} Un message personnalisé montre l'intérêt réel et augmente les chances de réponse.
+				
+				\vspace{3pt}
+				\textbf{À éviter :} message copié-collé, demande trop vague, insistance.
+						\column{0.40\textwidth}
+				\centering
+				\photo{3}{\linewidth}{0.62\textheight}\\[2pt]
+				{\scriptsize Exemple de message de mise en relation}
+					\end{columns}
+	\end{frame}
+	
+	\begin{frame}{4. Autoévaluation : mesurer les progrès du profil}
+		\footnotesize
+		\begin{tabular}{|p{3.4cm}|c|c|p{5.2cm}|}
+			\hline
+			\textbf{Critère} & \textbf{Avant} & \textbf{Après} & \textbf{Action restante}\\
+			\hline
+			Photo et titre & 1/5 & 4/5 & Photo plus récente et mieux cadrée\\ \hline
+			Résumé & 1/5 & 4/5 & Ajouter des mots-clés du secteur\\ \hline
+			Expériences & 2/5 & 3/5 & Détailler les résultats obtenus\\ \hline
+			Compétences et recommandations & 2/5 & 3/5 & Demander une recommandation\\ \hline
+			Réseau (contacts) & 1/5 & 3/5 & Se connecter à des professionnels\\
+			\hline
+		\end{tabular}
+		\vspace{6pt}
+		
+		\small
+		\textbf{Lecture :} les plus fortes progressions concernent la photo, le titre et le résumé, car ce sont les éléments les plus visibles. Les expériences et le réseau demandent plus de temps. L'autoévaluation sert à fixer les prochaines actions.\\[2pt]
+		{\scriptsize Notes indicatives, à adapter selon notre propre évaluation.}
+	\end{frame}
+	
+	\begin{frame}{Synthèse de l'application pratique}
+		\footnotesize
+		\begin{itemize}
+			\item \textbf{Profil LinkedIn} : un profil complet et cohérent augmente la visibilité auprès des recruteurs.
+			\item \textbf{Reformulation} : des textes clairs, précis et riches en mots-clés rendent les compétences visibles.
+			\item \textbf{Prise de contact} : un message soigné et personnalisé ouvre des opportunités de stage et d'échange.
+			\item \textbf{Autoévaluation} : elle permet d'améliorer le profil de façon continue, étape par étape.
+		\end{itemize}
+		\vspace{6pt}
+		\begin{block}{Idée centrale}
+			LinkedIn ne remplace pas les compétences : il aide à les montrer et à les faire connaître.
+		\end{block}
+		\begin{block}{Transition}
+			Cet outil a aussi des limites : vie privée, précautions et usage raisonnable (partie~4).
+		\end{block}
+	\end{frame}
+
+\end{document}
