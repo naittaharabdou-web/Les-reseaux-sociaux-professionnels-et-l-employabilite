@@ -1,0 +1,133 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{enumitem}
+
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{needspace}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\newcommand{\auteurpartie}[1]{\noindent\textit{Rédigé par : #1}\par\bigskip}
+
+\begin{document}
+
+	\setcounter{chapter}{2}
+
+	\chapter{Application pratique : le cas LinkedIn}
+	\auteurpartie{Es-Samlali Mohammed}
+	
+	\section{Introduction}
+	Aujourd'hui, la recherche d'un stage ou d'un emploi passe largement par les réseaux sociaux professionnels. LinkedIn occupe une place prépondérante : les recruteurs l'utilisent pour repérer des candidats, vérifier un parcours et engager le dialogue. Pour un étudiant en ingénierie, un profil bien construit constitue donc un véritable atout pour son employabilité.
+	
+	Cette partie de l'exposé quitte le terrain théorique pour s'appuyer sur un cas concret, le profil APCI. La démarche se déroule en quatre étapes : \textbf{analyser} le profil existant, le \textbf{reformuler}, \textbf{entrer en contact} avec des professionnels, puis \textbf{évaluer} les progrès accomplis. Le but est de montrer, par l'exemple, comment un profil quasiment vide peut devenir une présentation claire et convaincante.
+	
+	\section{Le profil APCI : analyse de départ}
+	À l'origine, le profil APCI est très peu renseigné : le titre est générique (« Étudiant »), il n'y a aucun résumé et le réseau de contacts est restreint. Cette situation est fréquente chez les étudiants, mais elle donne une première impression peu favorable. Un recruteur ne passe que quelques secondes sur un profil : il observe d'abord la photo, le titre et le résumé, puis il parcourt les expériences et les compétences.
+	
+	Ces éléments sont déterminants, car LinkedIn se comporte comme un moteur de recherche : plus un profil est complet et précis, plus il remonte dans les résultats des recruteurs. À l'inverse, un profil vide reste invisible, même lorsque son titulaire possède de réelles compétences.
+	
+	Le tableau~\ref{tab:analyse} synthétise cette analyse. Chaque rubrique répond à une interrogation du recruteur : \emph{qui est ce candidat ? que sait-il faire ? que recherche-t-il ?}
+	
+	\begin{table}[htbp]
+		\centering
+		\small
+		\begin{tabular}{L{2.8cm}L{4.4cm}L{6.4cm}}
+			\toprule
+			\textbf{Élément} & \textbf{Constat} & \textbf{Amélioration et raison}\\
+			\midrule
+			Photo & Peu professionnelle ou absente & Photo nette, fond neutre, visage visible : elle inspire confiance\\[2pt]
+			Titre & Trop général (« Étudiant ») & Préciser le domaine et les compétences : il apparaît dans les recherches\\[2pt]
+			Résumé & Court ou absent & 3 à 5 phrases : profil, atouts, objectif professionnel\\[2pt]
+			Expériences & Descriptions vagues & Missions concrètes et résultats obtenus\\[2pt]
+			Compétences & Peu nombreuses & Compétences ciblées avec les mots-clés du secteur\\
+			\bottomrule
+		\end{tabular}
+		\caption{Analyse du profil avant modification}
+		\label{tab:analyse}
+	\end{table}
+	
+	\section{La reformulation du profil}
+	Reformuler un profil, c'est réécrire ses rubriques afin qu'il soit lisible, précis et facile à repérer. Trois règles guident ce travail. La \textbf{clarté} impose des phrases courtes, sans jargon superflu. La \textbf{précision} exige des faits et des résultats plutôt que des généralités. Enfin, les \textbf{mots-clés} du secteur visé permettent au profil de ressortir dans les recherches des recruteurs.
+	
+	\begin{table}[htbp]
+		\centering
+		\small
+		\begin{tabular}{L{2.2cm}L{4cm}L{7.2cm}}
+			\toprule
+			\textbf{Rubrique} & \textbf{Avant} & \textbf{Après}\\
+			\midrule
+			Titre & Étudiant & Étudiant en ingénierie, rigoureux, esprit d'équipe, à la recherche d'un stage\\[2pt]
+			Résumé & Aucun & Parcours, compétences et projet professionnel présentés en quelques lignes\\[2pt]
+			Mission & Projet de groupe & Projet de groupe : rôle précis et résultat obtenu\\
+			\bottomrule
+		\end{tabular}
+		\caption{Exemples de reformulation}
+	\end{table}
+	
+	Le titre est la modification qui rapporte le plus : il s'affiche à côté du nom dans les résultats de recherche comme dans les messages. Quant au résumé, il permet de raconter son parcours avec ses propres mots et d'annoncer sans détour son objectif, ici la recherche d'un stage en ingénierie.
+	
+	\section{La prise de contact}
+	Un profil soigné ne suffit pas : encore faut-il se faire connaître. LinkedIn offre la possibilité d'envoyer une invitation accompagnée d'une courte note. C'est une occasion de se démarquer, car un message personnalisé témoigne d'un intérêt sincère et accroît les chances d'obtenir une réponse.
+	
+	\Needspace{9\baselineskip}
+	Un bon message suit une structure simple :
+	\begin{enumerate}
+		\item \textbf{Salutation et présentation} : qui je suis, en une phrase ;
+		\item \textbf{Raison du contact} : stage, conseil ou échange sur le métier ;
+		\item \textbf{Point commun} : formation, secteur ou groupe, pour créer un lien ;
+		\item \textbf{Demande claire} : un court échange, suivi d'un remerciement.
+	\end{enumerate}
+	
+	Il faut éviter les messages copiés-collés, les demandes trop floues et l'insistance. Un message bref, poli et précis vaut toujours mieux qu'un long texte impersonnel. Il est également recommandé de ne contacter que des personnes liées à son domaine, afin de bâtir un réseau réellement utile.
+	
+	\section{L'autoévaluation}
+	L'autoévaluation sert à mesurer l'effet des modifications et à définir les prochaines actions. Chaque critère est noté de 1 à 5, avant puis après les changements (notes indicatives, à adapter à notre propre évaluation).
+	
+	\begin{table}[htbp]
+		\centering
+		\small
+		\begin{tabular}{L{4.4cm}cc L{5.4cm}}
+			\toprule
+			\textbf{Critère} & \textbf{Avant} & \textbf{Après} & \textbf{Action restante}\\
+			\midrule
+			Photo et titre & 1/5 & 4/5 & Photo plus récente et mieux cadrée\\[2pt]
+			Résumé & 1/5 & 4/5 & Ajouter des mots-clés du secteur\\[2pt]
+			Expériences & 2/5 & 3/5 & Détailler les résultats obtenus\\[2pt]
+			Compétences et recommandations & 2/5 & 3/5 & Demander une recommandation\\[2pt]
+			Réseau (contacts) & 1/5 & 3/5 & Se connecter à des professionnels\\
+			\bottomrule
+		\end{tabular}
+		\caption{Autoévaluation du profil}
+	\end{table}
+	
+	Les progressions les plus marquées concernent la photo, le titre et le résumé : ce sont les éléments les plus visibles et les plus rapides à améliorer. Les expériences, les recommandations et le réseau exigent plus de temps, car ils se construisent peu à peu. L'autoévaluation devient ainsi un outil d'amélioration continue.
+	
+	\Needspace{10\baselineskip}
+	\subsection*{Plan d'action}
+	À l'issue de cette évaluation, quatre actions concrètes sont retenues :
+	\begin{itemize}
+		\item remplacer la photo par un cliché récent, net et professionnel ;
+		\item enrichir les expériences avec des missions précises et des résultats ;
+		\item demander au moins une recommandation à un enseignant ou à un encadrant ;
+		\item envoyer régulièrement quelques invitations personnalisées à des professionnels du domaine.
+	\end{itemize}
+	
+	\section{Synthése}
+	Le cas LinkedIn démontre qu'un profil complet et cohérent améliore nettement la visibilité d'un étudiant auprès des recruteurs. La reformulation met les compétences en évidence, la prise de contact ouvre des perspectives de stage et d'échange, et l'autoévaluation permet de progresser pas à pas.
+	
+	LinkedIn ne remplace pas les compétences : il aide à les montrer et à les faire connaître. Cet outil a cependant ses limites, notamment en matière de vie privée, de précautions et d'usage raisonnable, qui feront l'objet de la partie suivante de l'exposé.
+	
+	En résumé, trois idées sont à retenir : un profil doit être \textbf{complet}, car il constitue la première impression ; il doit être \textbf{précis}, car les recruteurs cherchent par mots-clés ; et il doit être \textbf{vivant}, c'est-à-dire entretenu et enrichi régulièrement grâce à l'autoévaluation et à de nouveaux contacts.
+
+\end{document}
