@@ -1,0 +1,447 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{tikz}
+
+\usetheme{Madrid}
+
+
+\newcommand{\photo}[3]{
+	\IfFileExists{PHOTO-#1-SEMLALI.jpeg}{\includegraphics[width=#2,height=#3,keepaspectratio]{PHOTO-#1-SEMLALI.jpeg}}{
+		\IfFileExists{PHOTO_#1_SEMLALI.jpeg}{\includegraphics[width=#2,height=#3,keepaspectratio]{PHOTO_#1_SEMLALI.jpeg}}{
+			\IfFileExists{PHOTO #1 SEMLALI.jpeg}{\includegraphics[width=#2,height=#3,keepaspectratio]{"PHOTO #1 SEMLALI.jpeg"}}{
+				\fbox{\footnotesize Image PHOTO-#1-SEMLALI.jpeg introuvable}}}}}
+
+\title[Les réseaux sociaux professionnels et l'employabilité]{Les réseaux sociaux professionnels et l'employabilité}
+\subtitle{Exposé de groupe}
+\author[Groupe APCI]{Abdelhadi Nait Tahar \and Mohamed Amine Ennaceri \\ \and Es-Samlali Mohammed \and Montassir Elmansour}
+\institute[ENTA-D]{\footnotesize ENTA-D \quad Filière : APCI\\Module : outils numériques, programmation collaborative et culture digitale (115)\\\normalsize Encadré par : Pr. Ayoub Jibouni}
+\date{}
+
+\begin{document}
+	
+	\begin{frame}
+		\titlepage
+		\begin{tikzpicture}[remember picture,overlay]
+			\node[anchor=south,yshift=0.6cm] at (current page.south)
+			{\includegraphics[height=1.1cm]{enta}};
+		\end{tikzpicture}
+	\end{frame}
+	
+	\begin{frame}{Plan de l'exposé}
+		\footnotesize
+		\begin{columns}[T]
+			\column{0.49\textwidth}
+			\textbf{Partie 1 : Introduction et notions fondamentales}
+			\begin{itemize}
+				\item Contexte et problématique
+				\item Définition de l'employabilité
+				\item Définition d'un réseau social professionnel
+				\item Lien entre réseau professionnel et employabilité
+			\end{itemize}
+			\vspace{4pt}
+			\textbf{Partie 2 : Le profil professionnel}
+			\begin{itemize}
+				\item Introduction : définition et importance
+				\item Méthodologie : les compétences
+				\item Exemple de profil professionnel
+				\item Synthèse
+			\end{itemize}
+			\column{0.49\textwidth}
+			\textbf{Partie 3 : Application pratique (cas LinkedIn)}
+			\begin{itemize}
+				\item Le profil APCI : point de départ et analyse
+				\item Reformulation du profil
+				\item La prise de contact
+				\item Autoévaluation et synthèse
+			\end{itemize}
+			\vspace{4pt}
+			\textbf{Partie 4 : Limites et conclusion}
+			\begin{itemize}
+				\item Les précautions à prendre
+				\item Protéger sa vie privée
+				\item Les limites de notre travail
+				\item Synthèse et conclusion
+			\end{itemize}
+		\end{columns}
+	\end{frame}
+	
+	
+	\section{Partie 1 : Introduction et notions fondamentales}
+	\begin{frame}[plain]
+		\centering
+		\vfill
+		{\usebeamerfont{title}\usebeamercolor[fg]{structure}\LARGE\bfseries Partie 1\par}
+		\vspace{0.5cm}
+		{\Large Introduction et notions fondamentales\par}
+		\vspace{0.3cm}
+		{\normalsize Contexte, employabilité, réseaux professionnels\par}
+		\vspace{0.6cm}
+		{\small\itshape Présentée par Abdelhadi Nait Tahar\par}
+		\vfill
+	\end{frame}
+	
+	\begin{frame}{Contexte et problématique}
+		\begin{itemize}
+			\item La recherche d'emploi mobilise la formation, les expériences, les candidatures et les relations professionnelles.
+			\item Les outils numériques offrent aussi des espaces pour présenter un parcours et échanger avec des professionnels.
+			\item Leur présence peut aider à se faire connaître, mais ne garantit pas une embauche.
+		\end{itemize}
+		\vfill
+		\begin{block}{Question}
+			Dans quelle mesure les réseaux sociaux professionnels peuvent-ils soutenir l'employabilité ?
+		\end{block}
+	\end{frame}
+	
+	\begin{frame}{L'employabilité}
+		\begin{block}{Définition}
+			Capacité à obtenir un emploi, à le conserver, à progresser, à s'adapter aux changements et à retrouver un emploi lorsque la situation évolue [1].
+		\end{block}
+		\begin{itemize}
+			\item Compétences et connaissances
+			\item Expériences et capacité d'apprentissage
+			\item Projet professionnel et possibilités du marché du travail
+		\end{itemize}
+		\small Source : Organisation internationale du Travail, 2000.
+	\end{frame}
+	
+	\begin{frame}{Qu'est-ce qu'un réseau social professionnel ?}
+		\begin{block}{Définition de travail}
+			Un service numérique consacré aux relations liées au travail et aux carrières.
+		\end{block}
+		\begin{itemize}
+			\item Le profil présente le parcours et les compétences
+			\item Les relations facilitent les échanges et la circulation d'informations
+			\item Selon la plateforme, on trouve aussi des communautés, des offres ou des ressources d'apprentissage
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}{Quel lien avec l'employabilité ?}
+		\begin{itemize}
+			\item Les réseaux peuvent rendre des compétences et des projets plus visibles
+			\item Les échanges peuvent aider à mieux connaître un métier ou un secteur
+			\item L'OCDE relève le rôle des plateformes professionnelles dans le signalement des compétences [2]
+		\end{itemize}
+		\vfill
+		\begin{block}{Idée essentielle}
+			Un réseau peut faciliter la visibilité et les contacts ; il ne remplace pas les compétences ni les autres démarches de recherche d'emploi.
+		\end{block}
+	\end{frame}
+	
+	\begin{frame}{Transition}
+		\begin{center}
+			\Large
+			Les réseaux professionnels offrent différents usages et possibilités.\\[0.5cm]
+			\normalsize
+			La partie suivante présentera ces usages et leurs apports plus en détail.
+		\end{center}
+	\end{frame}
+	
+	
+	\section{Partie 2 : Le profil professionnel}
+	\begin{frame}[plain]
+		\centering
+		\vfill
+		{\usebeamerfont{title}\usebeamercolor[fg]{structure}\LARGE\bfseries Partie 2\par}
+		\vspace{0.5cm}
+		{\Large Le profil professionnel\par}
+		\vspace{0.3cm}
+		{\normalsize Définition, compétences, exemple de profil\par}
+		\vspace{0.6cm}
+		{\small\itshape Présentée par Mohamed Amine Ennaceri\par}
+		\vfill
+	\end{frame}
+	
+	\begin{frame}{Introduction}
+		\begin{block}{Définition}Un profil professionnel désigne le résumé du parcour et des compétences de personne dans le cadre de son travail ou de sa recherche d’emploi.\end{block}
+		\begin{exampleblock}{Exemple}
+			Un étudiant en informatique peut présenter ses connaissances en
+			programmation, sa capacité à résoudre des problèmes et ses projets
+			universitaires.
+		\end{exampleblock}
+	\end{frame}
+	
+	\begin{frame}{Pourquoi est-il important ?}
+		\begin{itemize}
+			\item Identifier clairement ses points forts.
+			\item Faciliter la recherche d'un stage ou d'un emploi.
+			\item Présenter son parcours de manière organisée.
+			\item Montrer sa motivation et ses perspectives d'évolution.
+		\end{itemize}
+		\begin{center}
+			\includegraphics[height=0.38\textheight,keepaspectratio]{cv}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}{Méthodologie}
+		\begin{center}
+			\textbf{Les compétences professionnelles}
+		\end{center}
+		\begin{columns}[T]
+			\column{0.48\textwidth}
+			\begin{block}{Compétences techniques}
+				\begin{itemize}
+					\item Informatique et bureautique
+					\item Programmation
+					\item Langues étrangères
+					\item Outils spécialisés
+				\end{itemize}
+			\end{block}
+			\column{0.48\textwidth}
+			\begin{block}{Compétences personnelles}
+				\begin{itemize}
+					\item Communication
+					\item Travail en équipe
+					\item Organisation
+					\item Esprit d'analyse
+				\end{itemize}
+			\end{block}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{Exemple de profil professionnel}	
+		\begin{center}
+			\begin{exampleblock}{Conseil}
+				Présenter les expériences de la plus récente à la plus ancienne et
+				préciser les missions réalisées.
+			\end{exampleblock}
+			\includegraphics[height=0.45\textheight,keepaspectratio]{exemple}
+			
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}{Synthèse}
+		\begin{block}{Synthèse générale}
+			Le profil professionnel est un outil essentiel pour présenter son
+			parcours, valoriser ses compétences et définir ses objectifs.
+		\end{block}
+		Pour être efficace, il doit être :
+		\begin{itemize}
+			\item organisé et facile à lire ;
+			\item honnête et représentatif du parcours ;
+			\item adapté à la formation ou au poste recherché ;
+			\item mis à jour au fil des expériences.
+		\end{itemize}
+	\end{frame}
+	
+	\section{Partie 3 : Application pratique (cas LinkedIn)}
+	\begin{frame}[plain]
+		\centering
+		\vfill
+		{\usebeamerfont{title}\usebeamercolor[fg]{structure}\LARGE\bfseries Partie 3\par}
+		\vspace{0.5cm}
+		{\Large Application pratique\par}
+		\vspace{0.3cm}
+		{\normalsize Cas LinkedIn : profil APCI, reformulation, prise de contact et autoévaluation\par}
+		\vspace{0.6cm}
+		{\small\itshape Présentée par Es-Samlali Mohammed\par}
+		\vfill
+	\end{frame}
+	
+	\begin{frame}{1. Le profil APCI sur LinkedIn : point de départ}
+		\begin{columns}[T]
+			\column{0.54\textwidth}
+			\footnotesize
+			\begin{itemize}
+				\item \textbf{Objectif} : passer de la théorie à la pratique en analysant un profil réel et en mesurant son effet sur l'employabilité.
+				\item \textbf{Pourquoi LinkedIn ?} C'est le réseau professionnel le plus utilisé par les recruteurs pour chercher et vérifier des candidats.
+				\item \textbf{Constat de départ} : un profil presque vide donne une première impression faible, et les recruteurs passent très vite au profil suivant.
+				\item \textbf{Ce que le recruteur voit d'abord} : la photo, le titre, le résumé, puis les expériences et les compétences.
+				\item \textbf{Démarche} : analyser, reformuler, entrer en contact, puis évaluer le résultat.
+			\end{itemize}
+			\column{0.42\textwidth}
+			\centering
+			\photo{1}{\linewidth}{0.62\textheight}\\[2pt]
+			{\scriptsize Profil APCI avant modification}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{Analyse du profil : ce qui manque et pourquoi}
+		\footnotesize
+		\begin{tabular}{|p{2.4cm}|p{4.2cm}|p{5.4cm}|}
+			\hline
+			\textbf{Élément} & \textbf{Constat} & \textbf{Amélioration et raison}\\
+			\hline
+			Photo & Peu professionnelle ou absente & Photo nette, fond neutre, visage visible : elle inspire confiance\\ \hline
+			Titre & Trop général (« Étudiant ») & Préciser le domaine et les compétences : il apparaît dans les recherches\\ \hline
+			Résumé (« À propos ») & Court ou absent & 3 à 5 phrases : profil, atouts, objectif professionnel\\ \hline
+			Expériences & Descriptions vagues & Missions concrètes et résultats obtenus, pour prouver les compétences\\ \hline
+			Compétences & Peu nombreuses & Compétences ciblées sur le poste visé, avec mots-clés du secteur\\
+			\hline
+		\end{tabular}
+		\vspace{6pt}
+		
+		\small
+		\textbf{À retenir :} chaque rubrique répond à une question du recruteur : \emph{qui est-il ? que sait-il faire ? que cherche-t-il ?}
+	\end{frame}
+	
+	\begin{frame}{2. Reformulation : rendre le profil clair et convaincant}
+		\begin{columns}[T]
+			\column{0.60\textwidth}
+			\footnotesize
+			\begin{tabular}{|p{1.4cm}|p{2.6cm}|p{4cm}|}
+				\hline
+				& \textbf{Avant} & \textbf{Après}\\
+				\hline
+				Titre & Étudiant & Étudiant en ingénierie, rigoureux, à la recherche d'un stage\\ \hline
+				Résumé & Aucun & Parcours, compétences et projet professionnel en quelques lignes\\ \hline
+				Mission & Projet de groupe & Projet de groupe : rôle précis et résultat obtenu\\
+				\hline
+			\end{tabular}
+			\vspace{5pt}
+			
+			\footnotesize
+			\textbf{Trois règles de reformulation :}
+			\begin{itemize}
+				\item \textbf{Clarté} : phrases courtes, sans jargon inutile.
+				\item \textbf{Précision} : faits et résultats plutôt que généralités.
+				\item \textbf{Mots-clés} : ceux du secteur visé, pour être trouvé.
+			\end{itemize}
+			\column{0.36\textwidth}
+			\centering
+			\photo{2}{\linewidth}{0.6\textheight}\\[2pt]
+			{\scriptsize Profil après reformulation}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{3. La prise de contact : un message court et personnalisé}
+		\begin{columns}[T]
+			\column{0.56\textwidth}
+			\footnotesize
+			\textbf{Structure d'un bon message :}
+			\begin{enumerate}
+				\item \textbf{Salutation et présentation} : qui je suis, en une phrase.
+				\item \textbf{Raison du contact} : stage, conseil ou échange sur le métier.
+				\item \textbf{Point commun} : formation, secteur ou groupe, pour créer le lien.
+				\item \textbf{Demande claire} : un court échange, puis un remerciement.
+			\end{enumerate}
+			\vspace{3pt}
+			\textbf{Pourquoi c'est efficace ?} Un message personnalisé montre l'intérêt réel et augmente les chances de réponse.
+			
+			\vspace{3pt}
+			\textbf{À éviter :} message copié-collé, demande trop vague, insistance.
+			\column{0.40\textwidth}
+			\centering
+			\photo{3}{\linewidth}{0.62\textheight}\\[2pt]
+			{\scriptsize Exemple de message de mise en relation}
+		\end{columns}
+	\end{frame}
+	
+	\begin{frame}{4. Autoévaluation : mesurer les progrès du profil}
+		\footnotesize
+		\begin{tabular}{|p{3.4cm}|c|c|p{5.2cm}|}
+			\hline
+			\textbf{Critère} & \textbf{Avant} & \textbf{Après} & \textbf{Action restante}\\
+			\hline
+			Photo et titre & 1/5 & 4/5 & Photo plus récente et mieux cadrée\\ \hline
+			Résumé & 1/5 & 4/5 & Ajouter des mots-clés du secteur\\ \hline
+			Expériences & 2/5 & 3/5 & Détailler les résultats obtenus\\ \hline
+			Compétences et recommandations & 2/5 & 3/5 & Demander une recommandation\\ \hline
+			Réseau (contacts) & 1/5 & 3/5 & Se connecter à des professionnels\\
+			\hline
+		\end{tabular}
+		\vspace{6pt}
+		
+		\small
+		\textbf{Lecture :} les plus fortes progressions concernent la photo, le titre et le résumé, car ce sont les éléments les plus visibles. Les expériences et le réseau demandent plus de temps. L'autoévaluation sert à fixer les prochaines actions.\\[2pt]
+		{\scriptsize Notes indicatives, à adapter selon notre propre évaluation.}
+	\end{frame}
+	
+	\begin{frame}{Synthèse de l'application pratique}
+		\footnotesize
+		\begin{itemize}
+			\item \textbf{Profil APCI} : un profil complet et cohérent augmente la visibilité auprès des recruteurs.
+			\item \textbf{Reformulation} : des textes clairs, précis et riches en mots-clés rendent les compétences visibles.
+			\item \textbf{Prise de contact} : un message soigné et personnalisé ouvre des opportunités de stage et d'échange.
+			\item \textbf{Autoévaluation} : elle permet d'améliorer le profil de façon continue, étape par étape.
+		\end{itemize}
+		\vspace{6pt}
+		\begin{block}{Idée centrale}
+			LinkedIn ne remplace pas les compétences : il aide à les montrer et à les faire connaître.
+		\end{block}
+		\begin{block}{Transition}
+			Cet outil a aussi des limites : vie privée, précautions et usage raisonnable (partie~4).
+		\end{block}
+	\end{frame}
+	
+	
+	\section{Partie 4 : Limites et conclusion}
+	\begin{frame}[plain]
+		\centering
+		\vfill
+		{\usebeamerfont{title}\usebeamercolor[fg]{structure}\LARGE\bfseries Partie 4\par}
+		\vspace{0.5cm}
+		{\Large Les Limites \par}
+		\vspace{0.3cm}
+		{\normalsize Précautions, vie privée, synthèse\par}
+		\vspace{0.6cm}
+		{\small\itshape Présentée par Montassir\par}
+		\vfill
+	\end{frame}
+	
+	\begin{frame}{Les précautions à prendre}
+		\begin{itemize}
+			\item \textbf{Mots de passe :} on ne donne jamais son mot de passe ni un code reçu par message, même si la personne dit venir d'une entreprise.
+			\item \textbf{Fausses offres :} il faut se méfier des offres trop belles pour être vraies, par exemple un gros salaire sans entretien, ou une demande d'argent.
+			\item \textbf{Vérification :} avant de répondre à quelqu'un, on regarde son profil : son parcours est-il logique ? Son compte est-il récent ?
+			\item \textbf{Honnêteté :} on ne ment pas sur son parcours, car un recruteur peut facilement le vérifier.
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}{Protéger sa vie privée}
+		
+		\begin{block}{Ce qu'on évite de publier}
+			Son adresse personnelle, son numéro de téléphone (si ce n'est pas utile) et des informations sur sa famille.
+		\end{block}
+		
+		\begin{block}{Ce qu'on vérifie}
+			Les paramètres de confidentialité, pour choisir ce que les autres peuvent voir de notre profil.
+		\end{block}
+		
+		
+		\vspace{0.4cm}
+		Ce que l'on publie reste souvent visible longtemps : un futur employeur peut le lire un jour. Il faut donc réfléchir avant de publier ou de commenter.
+	\end{frame}
+	
+	\begin{frame}{Les limites de notre travail}
+		\begin{itemize}
+			\item Nous avons étudié un seul réseau et un seul profil, ce qui ne suffit pas pour tirer des conclusions valables pour tout le monde.
+			\item Nous n'avons pas mesuré de résultats concrets, comme le nombre de réponses reçues ou d'entretiens obtenus.
+			\item L'utilité de LinkedIn change beaucoup selon le domaine d'études et le pays.
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}{Synthèse}
+		\begin{itemize}
+			\item L'employabilité ne dépend pas seulement des compétences : elle dépend aussi de la façon de les montrer.
+			\item Les réseaux professionnels aident à être visible, à s'informer et à rencontrer des personnes du métier.
+			\item Un profil clair et honnête est plus utile qu'un profil long et vague.
+			\item Il faut rester prudent avec ses données personnelles et avec les offres suspectes.
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}{Conclusion}
+		Au début de notre exposé, nous nous demandions si les réseaux professionnels pouvaient aider un étudiant à mieux trouver du travail.
+		
+		
+		\begin{block}{Notre réponse}
+			Oui, à condition de bien les utiliser. Un profil soigné et des contacts de qualité peuvent ouvrir des portes, mais ils ne remplacent ni les compétences ni l'expérience.
+		\end{block}
+		
+		\vspace{0.3cm}
+		Notre conseil : commencer tôt, avant la fin des études, garder son profil à jour et rester prudent. Pour aller plus loin, on pourrait comparer plusieurs réseaux et suivre l'effet d'un profil amélioré sur plusieurs mois.
+	\end{frame}
+	
+	
+	
+	
+	\begin{frame}[plain]
+		\centering
+		\vfill
+		{\Huge \textbf{Merci de votre attention}}\par
+		\vfill
+	\end{frame}
+	
+\end{document}
